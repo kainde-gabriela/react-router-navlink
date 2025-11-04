@@ -5,22 +5,28 @@ const About = () => {
   return (
     <div className="flex flex-col items-center text-center mt-10 px-4">
       <h1 className="text-3xl font-bold text-blue-600 mb-4">About Me</h1>
+
       <img
         src={gabbyImage}
         alt="Gabby"
-        className="w-64 h-64 object-cover rounded-2xl shadow-lg mb-4"
+        className="w-64 h-64 object-cover rounded-2xl shadow-lg mb-6"
       />
-      <p className="text-lg text-gray-700 max-w-xl leading-relaxed">
-  Hai 👋, aku <strong>Gabby</strong>! Saat ini aku sedang belajar 
-  <span className="text-blue-600 font-semibold"> React.js </span> dan 
-  <span className="text-blue-600 font-semibold"> Tailwind CSS</span> 
-  untuk membangun aplikasi web yang interaktif dan modern. 🚀  
-  <br /><br />
-  Proyek ini — <em>Student Dashboard</em> — adalah hasil eksplorasi aku dalam 
-  memahami konsep <strong>React Router</strong>, pengelolaan komponen, 
-  dan styling responsif. Semoga dengan latihan ini, aku bisa terus berkembang 
-  menjadi seorang <strong>Front-End Developer</strong> yang kreatif 💻🌸
-</p>
+
+      <h2 className="text-2xl font-semibold text-gray-800 mb-2">
+        Kainde Gabriela
+      </h2>
+      <p className="text-gray-600 mb-6">NIM: 105012310030</p>
+
+      <div className="bg-white shadow-md rounded-xl p-6 text-gray-700 max-w-md w-full">
+        <p className="mb-2">
+          <span className="font-semibold text-blue-600">Jurusan:</span>{" "}
+          Sistem Informasi
+        </p>
+        <p>
+          <span className="font-semibold text-blue-600">About Me:</span>{" "}
+          Fun fact — saya bisa tamatkan drakor dalam 1 malam 😆🍿
+        </p>
+      </div>
 
     </div>
   );
